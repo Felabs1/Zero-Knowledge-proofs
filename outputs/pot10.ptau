@@ -1,0 +1,6 @@
+--2025-11-21 01:23:36--  https://hermez.s3-eu-west-1.amazonaws.com/powersOfTau28_hez_final_10.ptau
+Resolving hermez.s3-eu-west-1.amazonaws.com (hermez.s3-eu-west-1.amazonaws.com)... 3.5.72.232, 3.5.68.233, 3.5.71.95, ...
+Connecting to hermez.s3-eu-west-1.amazonaws.com (hermez.s3-eu-west-1.amazonaws.com)|3.5.72.232|:443... connected.
+HTTP request sent, awaiting response... 403 Forbidden
+2025-11-21 01:23:37 ERROR 403: Forbidden.
+
